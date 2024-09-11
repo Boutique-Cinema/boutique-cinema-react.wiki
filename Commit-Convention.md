@@ -1,4 +1,4 @@
-# Commit message 구조 💻
+# Commit message 구조
 
 ```bash
 타입 : 내용(#issueNumber)
