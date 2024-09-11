@@ -3,7 +3,7 @@
 ```bash
 타입 : 내용(#issueNumber)
 
-`feature: 로그인 페이지 추가`
+```feat : 로그인 페이지 추가```
 
 # Commit message Type
 
