@@ -3,7 +3,8 @@
 ```bash
 타입 : 내용(#issueNumber)
 
-```
+`feature: 로그인 페이지 추가`
+
 # Commit message Type
 
 - **fix** : 버그 및 에러 수정에 관한 커밋 메시지
