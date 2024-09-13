@@ -2,7 +2,7 @@
 
 타입 : 내용(#issueNumber)
 
-`예시) feat : 로그인 페이지 추가`
+`예시) feat : 로그인 페이지 추가(#8)`
 
 # Commit message Type
 
